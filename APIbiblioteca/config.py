@@ -1,0 +1,11 @@
+SECRET_KEY = 'chave_secreta_do_ti'
+
+DEBUZ = True
+
+DB_HOST = 'localhost'
+DB_NAME = r'C:\Users\Aluno\Downloads\_\Alicia.FDB'
+
+DB_USER = 'sysdba'
+DB_PASSWORD = 'sysdba'
+
+
